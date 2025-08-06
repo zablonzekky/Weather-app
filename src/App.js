@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 
 import Navbar from './components/Navbar';
 import Dashboard from './pages/Dashboard';
-import Forecast from './components/Forecast';
+import Forecast from './pages/Forecast';
 import History from './pages/History';
 import About from './pages/About';
 
